@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Ashwin Sathish — Systems Builder and Local AI Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#111824" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1f2937" stroke-width="0.6" opacity="0.45" />
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="320" rx="16" fill="url(#bg)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Subtle node-graph motif on the right -->
+  <g stroke="#30363d" stroke-width="1.5" fill="none" opacity="0.9">
+    <path d="M 810 90 C 870 90, 880 155, 945 155" />
+    <path d="M 810 225 C 870 225, 880 155, 945 155" />
+    <path d="M 945 155 C 1005 155, 1020 95, 1085 95" />
+    <path d="M 945 155 C 1005 155, 1020 215, 1085 215" />
+  </g>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
+    <rect x="705" y="72" width="105" height="36" rx="8" fill="#161b22" stroke="#30363d" />
+    <text x="757" y="95" text-anchor="middle" fill="#c9d1d9">local LLM</text>
+
+    <rect x="705" y="207" width="105" height="36" rx="8" fill="#161b22" stroke="#30363d" />
+    <text x="757" y="230" text-anchor="middle" fill="#c9d1d9">Neo4j RAG</text>
+
+    <rect x="905" y="137" width="84" height="36" rx="8" fill="#0d1117" stroke="#58a6ff" stroke-width="1.5" />
+    <text x="947" y="160" text-anchor="middle" fill="#58a6ff">MCP</text>
+
+    <rect x="1085" y="77" width="76" height="36" rx="8" fill="#161b22" stroke="#30363d" />
+    <text x="1123" y="100" text-anchor="middle" fill="#c9d1d9">Python</text>
+
+    <rect x="1085" y="197" width="76" height="36" rx="8" fill="#161b22" stroke="#30363d" />
+    <text x="1123" y="220" text-anchor="middle" fill="#c9d1d9">Rust</text>
+  </g>
+
+  <!-- Left copy -->
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="64" y="110" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" letter-spacing="1.5">~/ashwinsathish24</text>
+    <text x="64" y="172" fill="#e6edf3" font-size="54" font-weight="700" letter-spacing="-1">Ashwin Sathish</text>
+    <text x="64" y="216" fill="#8b949e" font-size="20">Mechanical engineer by degree. Local-first systems builder by habit.</text>
+    <text x="64" y="252" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14">Chennai · offline AI · workflow tooling · Rust / Slint UI</text>
+  </g>
+</svg>
